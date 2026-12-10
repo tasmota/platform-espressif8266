@@ -17,7 +17,7 @@
     "type": "git",
     "url": "https://github.com/tasmota/platform-espressif8266.git"
   },
-  "version": "2026.11.00",
+  "version": "2026.12.00",
   "frameworks": {
     "arduino": {
       "package": "framework-arduinoespressif8266",
@@ -42,8 +42,8 @@
       "type": "uploader",
       "optional": true,
       "owner": "pioarduino",
-      "package-version": "5.6.0",
-      "version": "https://github.com/pioarduino/registry/releases/download/0.0.1/esptoolpy-v5.6.0.zip"
+      "package-version": "5.7.0",
+      "version": "https://github.com/pioarduino/registry/releases/download/0.0.1/esptoolpy-v5.7.0.zip"
     },
     "tool-esp_install": {
       "type": "tool",
@@ -78,6 +78,13 @@
       "owner": "pioarduino",
       "package-version": "23.1.4",
       "version": "https://github.com/pioarduino/registry/releases/download/0.0.1/clangtidy-v23.1.4.zip"
+    },
+    "tool-clang-format": {
+      "type": "tool",
+      "optional": true,
+      "owner": "pioarduino",
+      "package-version": "23.1.4",
+      "version": "https://github.com/pioarduino/registry/releases/download/0.0.1/clang-format-v23.1.4.zip"
     },
     "tool-scons": {
       "type": "tool",
